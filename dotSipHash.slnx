@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="LICENSE.txt" />
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="dotSipHash/dotSipHash.csproj" />
+  <Project Path="dotSipHashBenchmarks/dotSipHashBenchmarks.csproj" />
+  <Project Path="dotSipHashTests/dotSipHashTests.csproj" />
+</Solution>
